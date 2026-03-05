@@ -1,0 +1,10 @@
+Interfaces\ProductRepository.class
+Main\JpaRepository.class
+ShoppingService\ShoppingCartService.class
+bean\Product.class
+bean\Order.class
+Interfaces\UserRepository.class
+Interfaces\OrderRepository.class
+Main\Main.class
+bean\User.class
+ShoppingService\ShopingCartController.class
